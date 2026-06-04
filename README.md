@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Gabriel Rosengren!
 
-I'm a self-taught and passionate **Junior Software Developer** who recently completed an intensive full-stack bootcamp at [Boolean UK](https://boolean.co.uk/). I love solving problems, writing clean and user-friendly code, and learning new technologies every day.
+I'm a self-taught and passionate **Junior Software Developer** who recently completed an intensive full-stack bootcamp at [Boolean UK](https://boolean.co.uk/). I love solving problems, writing clean and user-friendly code, and learning every day.
 
 ---
 
@@ -9,7 +9,7 @@ I'm a self-taught and passionate **Junior Software Developer** who recently comp
 - 🧠 Background in retail and sales, which gave me strong communication and collaboration skills.  
 - 💻 Built several full-stack projects using **React, Node.js, Express, and TypeScript**.  
 - 👨‍💻 Always curious and excited to explore new technologies and take on challenges.  
-- 🌍 Actively looking for my first opportunity as a developer – let’s build something awesome together!
+- 🌍 Actively looking for my first opportunity as a developer!
 
 ---
 
