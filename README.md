@@ -22,8 +22,6 @@ It's built with TypeScript, React, Express, Socket.IO, Prisma and PostgreSQL, as
 
 ## What I work with
 
-| | |
-| --- | --- |
-| **Frontend** | TypeScript, React, Vite, Tailwind CSS, HTML, CSS |
-| **Backend** | Node.js, Express, WebSockets, PostgreSQL, Prisma |
-| **Testing and tools** | Vitest, Playwright, Docker, GitHub Actions, Git |
+- **Frontend:** TypeScript, React, Vite, Tailwind CSS, HTML, CSS
+- **Backend:** Node.js, Express, WebSockets, PostgreSQL, Prisma
+- **Testing and tools:** Vitest, Playwright, Docker, GitHub Actions, Git
